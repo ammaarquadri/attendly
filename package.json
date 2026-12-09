@@ -1,0 +1,1 @@
+{"name":"attendly-demo","version":"2.0.0","private":true,"engines":{"node":">=22"},"scripts":{"dev":"netlify dev","test":"node --test tests/demo.test.cjs"},"devDependencies":{"netlify-cli":"^23.0.0"}}

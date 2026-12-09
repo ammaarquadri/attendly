@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+
+
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+<div class="login-wrap">
+  <section class="login-art" aria-hidden="false">
+    <div class="brand" style="padding:0"><img id="lgLogo" src="assets/images/logo.svg" alt=""><div><b id="lgName"></b><span id="lgTag"></span></div></div>
+    <div>
+      <h1>Attendance, <span class="gold">beautifully</span> managed.</h1>
+      <ul>
+        <li><svg class="icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Mark a class in under a minute</li>
+        <li><svg class="icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Live dashboards and exportable reports</li>
+        <li><svg class="icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Role-based access for admins, principals and teachers</li>
+      </ul>
+    </div>
+    <p class="small" style="opacity:.6" id="lgFoot"></p>
+  </section>
+  <main class="login-form-side">
+    <div class="login-card">
+      <!-- sign in -->
+      <div class="alert info"><div>Public demo only. Never enter real school data.<br>admin@attendly.demo / Attendly@123<br>principal@attendly.demo or teacher@attendly.demo (same password).<br><button type="button" class="btn btn-sm" id="resetDemo">Reset demo data</button></div></div><form id="fLogin" novalidate>
+        <h2>Welcome back</h2><p class="muted" style="margin-bottom:22px">Sign in to your school account.</p>
+        <div id="lgMsg"></div>
+        <div class="field" data-field="email"><label for="email">Email</label><input class="input" id="email" name="email" type="email" autocomplete="username" required><span class="err" role="alert"></span></div>
+        <div class="field" data-field="password"><label for="password">Password</label><input class="input" id="password" name="password" type="password" autocomplete="current-password" required><span class="err" role="alert"></span></div>
+        <div style="display:flex;justify-content:flex-end;margin:-4px 0 16px"><a href="#" id="toForgot" class="small">Forgot password?</a></div>
+        <button class="btn btn-primary" style="width:100%;height:44px" type="submit" id="btnLogin">Sign in</button>
+      </form>
+      <!-- forgot -->
+      <form id="fForgot" class="hidden" novalidate>
+        <h2>Reset password</h2><p class="muted" style="margin-bottom:22px">No email is sent in this demo. Use the published credentials or reset demo data.</p>
+        <div class="field"><label for="fe">Email</label><input class="input" id="fe" name="email" type="email" required></div>
+        <button class="btn btn-primary" style="width:100%;height:44px" type="submit" id="btnForgot">Show recovery guidance</button>
+        <p style="margin-top:16px;text-align:center"><a href="#" class="toLogin small">Back to sign in</a></p>
+      </form>
+      <!-- new password after email link -->
+      <form id="fReset" class="hidden" novalidate>
+        <h2>Choose a new password</h2><p class="muted" style="margin-bottom:22px">Use at least 8 characters.</p>
+        <div class="field"><label for="np">New password</label><input class="input" id="np" name="password" type="password" minlength="8" autocomplete="new-password" required></div>
+        <button class="btn btn-primary" style="width:100%;height:44px" type="submit" id="btnReset">Update password</button>
+      </form>
+    </div>
+  </main>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script src="config.js"></script>
+<script src="assets/js/demo.js"></script>
+<script src="assets/js/login.js"></script>
+<footer style="text-align:center;padding:16px"><a href="https://www.linkedin.com/in/ammaarquadri/" target="_blank" rel="noopener">Created by M.A.Q.</a> · Public demo only</footer></body>
+</html>

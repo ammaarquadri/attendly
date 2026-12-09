@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- SEO:START (generated from config.js by scripts/apply-branding.js) -->
+<title>Attendly - School Attendance Management System – Attendance Portal</title>
+<meta name="description" content="Public demo attendance portal for staff of Attendly - School Attendance Management System. Mark attendance, track absences and view reports.">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Attendly - School Attendance Management System">
+<meta property="og:title" content="Attendly - School Attendance Management System – Attendance Portal">
+<meta property="og:description" content="Public demo attendance portal for staff of Attendly - School Attendance Management System. Mark attendance, track absences and view reports.">
+
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Attendly - School Attendance Management System – Attendance Portal">
+<meta name="twitter:description" content="Public demo attendance portal for staff of Attendly - School Attendance Management System. Mark attendance, track absences and view reports.">
+
+<!-- SEO:END -->
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+
+
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+<header class="landing-hero">
+  <div class="landing-nav" style="position:relative">
+    <div class="brand" style="padding:0"><img id="logo" src="assets/images/logo.svg" alt="" width="40" height="40"><div><b id="name"></b><span id="tag"></span></div></div>
+    <a class="btn" href="login.html" style="background:var(--accent);border-color:var(--accent);color:#1a1405">Staff sign in</a>
+  </div>
+  <div class="inner">
+    <h1>Attendance management, <span style="color:var(--accent)">done properly.</span></h1>
+    <p class="lead">A demonstration portal for teachers, principals and administrators to record daily attendance, review trends and keep every student on track.</p>
+    <a class="btn btn-lg" href="login.html" style="background:#fff;color:#0B1F4B;height:46px;padding:0 24px">Sign in to the portal</a>
+  </div>
+</header>
+<main class="landing-section">
+  <div class="grid cols-3">
+    <article class="card feature"><div class="ico"><svg class="icon" viewBox="0 0 24 24"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h2 style="font-size:18px;margin-bottom:6px">Fast daily attendance</h2><p class="muted">Present, absent, late, half day or leave — mark a whole class in one tap per student and save.</p></article>
+    <article class="card feature"><div class="ico"><svg class="icon" viewBox="0 0 24 24"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg></div><h2 style="font-size:18px;margin-bottom:6px">Insightful reports</h2><p class="muted">Daily, weekly and monthly summaries, student and class reports, with CSV, PDF and print export.</p></article>
+    <article class="card feature"><div class="ico"><svg class="icon" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h2 style="font-size:18px;margin-bottom:6px">Role-based demo</h2><p class="muted">Teachers see only their classes. Principals and administrators get school-wide visibility.</p></article>
+  </div>
+</main>
+<footer class="site"><span id="foot"></span></footer>
+<script src="config.js"></script>
+<script>
+(function () {
+  var c = window.SCHOOL_CONFIG || {}, r = document.documentElement.style;
+  r.setProperty('--brand', c.primaryColor || '#0B1F4B'); r.setProperty('--accent', c.secondaryColor || '#C9A24B');
+  try { var t = localStorage.getItem('att_theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  document.getElementById('name').textContent = c.name || ''; document.getElementById('tag').textContent = c.tagline || '';
+  var logo = document.getElementById('logo'); if (c.logo) logo.src = c.logo;
+  document.getElementById('foot').textContent = '© ' + new Date().getFullYear() + ' ' + (c.name || '') + (c.address ? ' · ' + c.address : '') + (c.phone ? ' · ' + c.phone : '');
+  // Keep SEO tags in sync with config.js (search engines that run JS) — static tags above are the fallback.
+  if (c.name) {
+    var title = c.name + ' – Attendance Portal'; document.title = title;
+    var set = function (sel, attr, val) { var el = document.querySelector(sel); if (el && val) el.setAttribute(attr, val); };
+    set('meta[property="og:title"]', 'content', title); set('meta[name="twitter:title"]', 'content', title);
+    var base = (c.siteUrl || '').replace(/\/$/, '');
+    if (base) { set('link[rel=canonical]', 'href', base + '/'); set('meta[property="og:url"]', 'content', base + '/'); }
+    document.getElementById('ld').textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'School', name: c.name, url: base ? base + '/' : undefined, address: c.address, telephone: c.phone, email: c.email });
+  }
+})();
+</script>
+<footer style="text-align:center;padding:16px"><a href="https://www.linkedin.com/in/ammaarquadri/" target="_blank" rel="noopener">Created by M.A.Q.</a> · Public demo only</footer></body>
+</html>
